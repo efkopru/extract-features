@@ -1,5 +1,7 @@
 # Overview
 
+By [Esad Kopru](https://www.ekopru.com/). Reuse only with credit: see [Credit and reuse](#credit-and-reuse).
+
 src/extract.py was originally written to run as a standalone script, but is now a collection of functions to be run in ArcGIS Pro for: 
 - generation of a local raster file from an imagery service
 - extraction of vector features from the local raster file. 
@@ -45,4 +47,12 @@ While the initial results are decent, attribution text on images seems to have c
 - attempt to remove the attribution text from input raster tiles
 - modify the default parameters for arcpy.geoai.ExtractFeaturesUsingAIModels()
 - attempt to train and/or refine a model using local imagery and compare the results to the use of ESRI's pre-trained models
-- extract other features besides buildings 
+- extract other features besides buildings
+
+## Credit and reuse
+
+© 2025 Esad Kopru. Reuse only with credit. You may quote, copy, share, or adapt any part of this work, including its code, text, the fishnet grid, and the building outlines on the two pictures, only with this reference:
+
+> Esad Kopru, *extract-features: Building Footprints from Imagery in ArcGIS Pro*, 2025, https://github.com/efkopru/extract-features
+
+[LICENSE.md](LICENSE.md) has the full rules, and lists the material from others that needs its own credit.

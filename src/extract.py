@@ -1,3 +1,4 @@
+# Copyright 2025 Esad Kopru, https://github.com/efkopru/extract-features. Reuse only with credit: see LICENSE.md.
 import os
 import time
 from dotenv import load_dotenv

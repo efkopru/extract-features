@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Reuse only with credit. If you use any part of this work, give the reference below. LICENSE.md has the rules."
+title: "extract-features: Building Footprints from Imagery in ArcGIS Pro"
+type: software
+abstract: >-
+  ArcPy functions that export imagery as raster tiles, stitch them into one mosaic and extract
+  building footprints with Esri's pretrained model for the United States.
+authors:
+  - family-names: "Kopru"
+    given-names: "Esad"
+    website: "https://www.ekopru.com/"
+date-released: 2025-09-20
+url: "https://github.com/efkopru/extract-features"
+repository-code: "https://github.com/efkopru/extract-features"
+license-url: "https://github.com/efkopru/extract-features/blob/main/LICENSE.md"
